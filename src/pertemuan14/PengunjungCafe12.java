@@ -2,19 +2,16 @@ package pertemuan14;
 
 public class PengunjungCafe12 {
 
-   static void daftarPengunjung(String... namaPengunjung) {
-        System.out.println("Daftar Nama Pengunjung:");
+  static void daftarPengunjung(int nomorMeja, String... namaPengunjung) {
+        System.out.println("Daftar Nama Pengunjung (Meja " + nomorMeja + "):");
         for (String nama : namaPengunjung) {
             System.out.println("- " + nama);
         }
     }
 
     public static void main(String[] args) {
-        daftarPengunjung("Ali", "Budi", "Citra");
-        daftarPengunjung("Andi");
-        daftarPengunjung("Doni", "Eti", "Fahmi", "Galih");
-
-        String[] tamu = {"Ali", "Budi", "Citra"};
-        daftarPengunjung(tamu);
+        daftarPengunjung(1, "Ali", "Budi", "Citra");
+        daftarPengunjung(2, "Andi");
+        daftarPengunjung(3, "Doni", "Eti", "Fahmi", "Galih");
     }
 }
